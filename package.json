@@ -1,0 +1,13 @@
+{
+  "name": "merge-discontinuous-time-ranges",
+  "version": "1.0.0",
+  "description": "NodeJS module to merge discontinuous time ranges with a gap threshold",
+  "main": "my-module.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs"
+}
